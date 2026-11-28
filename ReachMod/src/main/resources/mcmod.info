@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "reachmod",
+    "name": "Reach Mod",
+    "description": "Adjustable attack reach. Use /reach <3.0-6.0|on|off>.",
+    "version": "${version}",
+    "mcversion": "1.8.9",
+    "authorList": []
+  }
+]
